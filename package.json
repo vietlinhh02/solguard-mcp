@@ -1,0 +1,37 @@
+{
+  "name": "solguard-mcp",
+  "version": "0.1.0",
+  "description": "Solana Transaction & Program Security Guard — wire-format decoder, drainer detector, Token-2022/BPF program inspector, CLI & MCP server for AI agents",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "solguard": "./dist/cli.js",
+    "solguard-mcp": "./dist/mcp-server.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "cli": "node dist/cli.js",
+    "mcp": "node dist/mcp-server.js"
+  },
+  "keywords": [
+    "solana",
+    "security",
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "spl-token",
+    "token-2022",
+    "wallet-security"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
